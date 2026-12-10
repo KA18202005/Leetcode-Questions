@@ -10,6 +10,7 @@ public:
             int newVal = op[1];
             int idx = pos[oldVal];
             nums[idx] = newVal;
+            pos.erase(oldVal);
             pos[newVal] = idx;
         }
         return nums;
