@@ -11,7 +11,7 @@ public:
     int minOperations(vector<int>& nums) {
         parents.clear();
         int ans = 0;
-        for (int i = 0; i < nums.size(); i++) {
+        for (int i = 0; i < nums.size() / 2; i++) {
             int j = nums.size() - i - 1;
             int p1 = findParent(nums[i]);
             int p2 = findParent(nums[j]);
