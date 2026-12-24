@@ -1075,6 +1075,7 @@ Happy Coding! 🚀
 | [0233-number-of-digit-one](https://github.com/KA18202005/Leetcode-Questions/tree/master/0233-number-of-digit-one) |
 | [0268-missing-number](https://github.com/KA18202005/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/KA18202005/Leetcode-Questions/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/KA18202005/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/KA18202005/Leetcode-Questions/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/KA18202005/Leetcode-Questions/tree/master/0398-random-pick-index) |
 | [0412-fizz-buzz](https://github.com/KA18202005/Leetcode-Questions/tree/master/0412-fizz-buzz) |
@@ -2078,4 +2079,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/KA18202005/Leetcode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/KA18202005/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
